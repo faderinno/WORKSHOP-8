@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="utf-8">
+    <title>Työpaja 8</title>
+    <script src="script.js" defer></script>
+</head>
+
+<body class="ws8">
+    <h1>Työpaja 8: XML:n parsiminen JavaScriptillä</h1>
+    <hr />
+    <p>Tässä harjoituksessa harjoittelemme AJAXin käyttöä XML-datan kanssa.</p>
+
+    <hr />
+    <h2>Harjoitus 1: Käytännön haaste: OpenWeatherMap API (XML)</h2>
+
+    <ul>
+        <li>Hae sääpainike: <button onclick="getWeatherXML('Helsinki')">Hae data</button></li>
+    </ul>
+    
+    <p>Valitse kaupunki listalta:</p>
+    <select name="mySelect" id="city" onchange="getWeatherXML(this.value)">
+        <option value="Helsinki">Helsinki</option>
+        <option value="Stockholm">Tukholma</option>
+        <option value="Rome">Rooma</option>
+        <option value="New York">New York</option>
+    </select>
+
+    <p>Tai kirjoita hakusana: 
+        <input id="citysearch" />
+        <button id="search" onclick="searchWeather()">Hae</button>
+    </p>
+
+    <div id="weatherdata">Säätiedot näkyvät täällä.</div>
+
+</body>
+</html>
